@@ -131,7 +131,7 @@ is generated again relative to today's date.
 * **PowerShell** (SQL Server Express, Windows authentication):
 
 ```powershell
-sqlcmd -S .\SQLEXPRESS -E -Q "ALTER DATABASE ELibraryDb SET SINGLE_USER WITH ROLLBACK IMMEDIATE; DROP DATABASE ELibraryDb"
+sqlcmd -S .\SQLEXPRESS -E -C -Q "ALTER DATABASE ELibraryDb SET SINGLE_USER WITH ROLLBACK IMMEDIATE; DROP DATABASE ELibraryDb"
 ```
 
 ## 10. Notes for developers
