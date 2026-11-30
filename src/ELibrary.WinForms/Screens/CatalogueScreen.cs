@@ -133,7 +133,7 @@ internal sealed class CatalogueScreen : ScreenBase
         lower.Panel1.Controls.Add(WithCaption("Copies", _copies));
         lower.Panel2.Controls.Add(WithCaption("E-resource links (double-click to open)", _links));
 
-        var detailPanel = new Panel();
+        var detailPanel = new Panel { Dock = DockStyle.Fill };
         Ui.Stack(detailPanel, lower, null, _details, actions);
 
         var split = Ui.Split(Orientation.Horizontal, 0.45);
